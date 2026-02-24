@@ -7,7 +7,7 @@ This application ingests field boundaries, discovers Sentinel-2 L2A scenes, appl
 ## Documentation
 
 - `README.md`: full application overview, local run flow, outputs, and operations.
-- `awsreadme.md`: detailed AWS productionization architecture, scaling, storage, and deployment guidance.
+- `READMEAWS.md`: detailed AWS productionization architecture, scaling, storage, and deployment guidance.
 
 ## What the application does
 
