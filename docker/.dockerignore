@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.git/
+.venv/
+venv/
+outputs/
+field_data/
+notebooks/
+.pytest_cache/
+
